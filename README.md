@@ -16,7 +16,7 @@ RoveSQL 是一款面向研发、运维与数据人员的数据库管理桌面工
 - **核心能力**：Monaco SQL 编辑器与智能补全、执行计划可视化、虚拟滚动数据网格、可视化表设计与实时 DDL、流式导入导出、跨库数据传输、结构/数据对比、定时备份、运维工具与 ER 模型
 - **授权方式**：首次安装提供 30 天免费试用（无需激活即可体验全部功能）；试用期结束后需使用与本机绑定的注册码激活
 
-**当前发布**：Windows x64（NSIS 安装程序）· [下载 v1.0.2](downloads/RoveSQL%20Setup%201.0.2.exe)（79.8 MB）· [下载目录与自动更新清单](downloads/)
+**当前发布**：Windows x64（NSIS 安装程序）· [下载 v1.0.2](downloads/RoveSQL%20Setup%201.0.2.exe)（79.8 MB）· [下载目录](downloads/)
 
 **文档**：[完整功能说明](功能说明.md) · [更新日志](CHANGELOG.md) · [官网与在线下载](https://rovesql.yunchencloud.cn/)
 
@@ -32,7 +32,7 @@ RoveSQL is a desktop database management tool for developers, DBAs, and data tea
 - **Core features**: Monaco SQL editor with metadata autocomplete, visual explain plans, virtualized data grid, visual table designer with live DDL, streaming import/export, cross-engine data transfer, schema & data comparison, scheduled backups, DBA tools, and ER diagrams
 - **Licensing**: 30-day free trial on first install with full feature access; a machine-bound activation key is required after the trial
 
-**Current release**: Windows x64 (NSIS installer) · [Download v1.0.2](downloads/RoveSQL%20Setup%201.0.2.exe) (79.8 MB) · [Downloads & auto-update manifest](downloads/)
+**Current release**: Windows x64 (NSIS installer) · [Download v1.0.2](downloads/RoveSQL%20Setup%201.0.2.exe) (79.8 MB) · [Downloads](downloads/)
 
 **Docs**: [Full feature guide](FEATURES.md) · [Changelog](CHANGELOG.md) · [Official website & online download](https://rovesql.yunchencloud.cn/)
 
@@ -46,7 +46,7 @@ RoveSQL is a desktop database management tool for developers, DBAs, and data tea
 | `README.zh-CN.md` / `README.en.md` | 完整项目介绍（中 / 英）/ Full project overview (ZH / EN) |
 | `功能说明.md` / `FEATURES.md` | 完整功能说明（中 / 英）/ Full feature specification (ZH / EN) |
 | `CHANGELOG.md` | 中英双语更新日志 / Bilingual release notes |
-| `downloads/` | 安装包与自动更新清单 / Installers and auto-update manifest |
+| `downloads/` | 安装包 / Installers |
 | `LICENSE` | Apache License 2.0（应用授权见上文）/ Apache License 2.0 (see licensing above for app activation) |
 
 ## 联系 / Contact

@@ -35,7 +35,6 @@ RoveSQL 是一款面向研发、运维与数据人员的跨平台数据库管理
 | 文件 | 平台 | 大小 | 说明 |
 | --- | --- | --- | --- |
 | [`RoveSQL Setup 1.0.2.exe`](downloads/RoveSQL%20Setup%201.0.2.exe) | Windows x64 | 79.8 MB | NSIS 安装程序 |
-| [`latest.yml`](downloads/latest.yml) | — | 342 B | 应用内自动更新元数据 |
 
 - 官网与在线下载：<https://rovesql.yunchencloud.cn/>
 - 自动更新源：`https://rovesql.yunchencloud.cn/download/`（也可通过 `ROVESQL_UPDATE_URL` 在运行时覆盖）
@@ -53,7 +52,6 @@ RoveSQL 是一款面向研发、运维与数据人员的跨平台数据库管理
 - [CHANGELOG.md](CHANGELOG.md) — 中英双语更新日志
 - [README.en.md](README.en.md) — English overview
 - [FEATURES.md](FEATURES.md) — Full feature specification (English)
-- [downloads/README.md](downloads/README.md) — 安装包与自动更新说明
 
 ## 联系
 

@@ -35,7 +35,6 @@ The latest release is **v1.0.2**. Windows x64 installer is available in [`downlo
 | File | Platform | Size | Description |
 | --- | --- | --- | --- |
 | [`RoveSQL Setup 1.0.2.exe`](downloads/RoveSQL%20Setup%201.0.2.exe) | Windows x64 | 79.8 MB | NSIS installer |
-| [`latest.yml`](downloads/latest.yml) | — | 342 B | In-app auto-update manifest |
 
 - Website & online download: <https://rovesql.yunchencloud.cn/>
 - Update feed: `https://rovesql.yunchencloud.cn/download/` (override at runtime with `ROVESQL_UPDATE_URL`)
@@ -53,7 +52,6 @@ The repository includes an Apache License 2.0 `LICENSE` file; commercial activat
 - [功能说明.md](功能说明.md) — Complete feature specification (Chinese)
 - [CHANGELOG.md](CHANGELOG.md) — Bilingual release notes
 - [README.zh-CN.md](README.zh-CN.md) — Chinese overview
-- [downloads/README.md](downloads/README.md) — Installer and auto-update notes
 
 ## Contact
 

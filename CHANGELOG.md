@@ -45,7 +45,6 @@
 ### 安装包
 
 - Windows 安装程序（64 位 · NSIS）：[`RoveSQL Setup 1.0.2.exe`](downloads/RoveSQL%20Setup%201.0.2.exe) · 79.8 MB
-- 自动更新清单：[`latest.yml`](downloads/latest.yml)
 
 ## v1.0.1 (2026-12-25)
 
@@ -164,7 +163,6 @@ Feature expansion and stability release: adds DBA tools, connection templates an
 ### Installer
 
 - Windows installer (64-bit · NSIS): [`RoveSQL Setup 1.0.2.exe`](downloads/RoveSQL%20Setup%201.0.2.exe) · 79.8 MB
-- Auto-update manifest: [`latest.yml`](downloads/latest.yml)
 
 ## v1.0.1 (2026-12-25)
 
