@@ -57,4 +57,4 @@ The repository includes an Apache License 2.0 `LICENSE` file; commercial activat
 
 ## Contact
 
-Wuhan Yunchen Technology Co., Ltd. · Manager Xie · WeChat / Phone: `13476865273`
+Wuhan Yunchen Technology Co., Ltd. · Manager Xie · WeChat / Phone: `13476865273` · Email: `415842893@qq.com`

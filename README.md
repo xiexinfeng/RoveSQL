@@ -51,4 +51,4 @@ RoveSQL is a desktop database management tool for developers, DBAs, and data tea
 
 ## 联系 / Contact
 
-武汉云晨科技有限公司 · 谢经理 · 微信 / WeChat：`13476865273`（电话微信同步）
+武汉云晨科技有限公司 · 谢经理 · 微信 / WeChat：`13476865273`（电话微信同步） · 邮箱 / Email：`415842893@qq.com`
