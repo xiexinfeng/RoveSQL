@@ -38,13 +38,6 @@ RoveSQL 是一款面向研发、运维与数据人员的跨平台数据库管理
 
 - 官网与在线下载：<https://rovesql.yunchencloud.cn/>
 - 自动更新源：`https://rovesql.yunchencloud.cn/download/`（也可通过 `ROVESQL_UPDATE_URL` 在运行时覆盖）
-- macOS 与 Linux 构建目标已在 `electron-builder.yml` 中配置，尚未发布安装包
-
-## 授权说明
-
-首次安装提供 **30 天免费试用**，无需激活即可体验全部功能；试用期结束后需输入与本机识别码绑定的注册码激活，未激活时仅开放帮助、语言与关于菜单。
-
-源码仓库遵循 `LICENSE` 中的 Apache License 2.0；桌面应用的商业授权与激活规则以上述说明为准。
 
 ## 文档
 

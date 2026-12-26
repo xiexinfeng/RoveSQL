@@ -78,7 +78,7 @@
 
 - 修复 SQL 标签切换后错误面板状态丢失
 - 修复浅色主题下索引字段选中态对比度不足、Windows 取消导出后临时文件残留等问题
-- 修复检查更新下载时版本号显示异常、正式激活后未在界面显示授权到期时间
+- 修复检查更新下载时版本号显示异常
 
 ### 安装包
 
@@ -196,7 +196,7 @@ Major UX and stability release: adds table/column comments and index management,
 
 - Fixed error panel state loss when switching SQL tabs
 - Fixed low contrast for selected index fields in the light theme and leftover temporary files after cancelling an export on Windows
-- Fixed version number display while downloading an update and missing license expiry display after activation
+- Fixed version number display while downloading an update
 
 ### Installer
 

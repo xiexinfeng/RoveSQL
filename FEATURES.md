@@ -9,9 +9,7 @@ RoveSQL is a desktop database management tool for developers, operations enginee
 
 - **One installer, 9 engines**: SQLite, MySQL / MariaDB, PostgreSQL, SQL Server, Oracle, MongoDB, Redis, ClickHouse, Snowflake.
 - **66 connection presets**: covering mainstream engines, Chinese cloud databases, domestic databases, and overseas cloud providers; selecting a preset fills in default ports and parameters. 14 protocol-compatible presets are tagged with a "Protocol Compatible" badge to distinguish them from native drivers.
-- **Platform availability**: Windows / macOS positioning (the Linux build is not yet delivered; only the Windows installer is currently published).
 - **Multilingual UI**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Russian, Spanish, Portuguese (Brasil); switchable at any time.
-- **Licensing**: a 30-day free trial on first install with full feature access; after the trial, a license key bound to the machine ID is required for activation. Without activation, only Help, Language, and About menus are available.
 
 ---
 

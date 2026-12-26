@@ -38,13 +38,6 @@ The latest release is **v1.0.2**. Windows x64 installer is available in [`downlo
 
 - Website & online download: <https://rovesql.yunchencloud.cn/>
 - Update feed: `https://rovesql.yunchencloud.cn/download/` (override at runtime with `ROVESQL_UPDATE_URL`)
-- macOS and Linux targets are configured in `electron-builder.yml` but not yet published
-
-## Licensing
-
-The first install includes a **30-day free trial** with full feature access. After the trial, activation with a machine-bound license key is required; without activation, only Help, Language, and About menus are available.
-
-The repository includes an Apache License 2.0 `LICENSE` file; commercial activation terms for the desktop application follow the policy above.
 
 ## Documentation
 
